@@ -1,4 +1,12 @@
 {
+  "settings": {
+    "al.enableCodeActions": false,
+    "allint.enabled": false,
+    "al.enableCodeAnalysis": false,
+    "search.exclude": {
+      "**.xlf": true
+    }
+  },
   "folders": [
     {
       "path": "./_Exclude_APIV1_ Tests"
@@ -283,34 +291,25 @@
       "path": "./VAT Group Management Tests"
     },
     {
-      "path": "./Shopify Connector Test/DisabledTests"
+      "path": "./Test Runner/src/DataDrivenTest"
     },
     {
       "path": "./System Application/Email/src/Test Email"
     },
     {
+      "path": "./Sales Lines Suggestions Tests/AI Tests"
+    },
+    {
+      "path": "./Sales Lines Suggestions Tests/AttachmentHandlerPromptTests"
+    },
+    {
+      "path": "./Performance Toolkit Tests/src/Mock Tests"
+    },
+    {
       "path": "./Contoso Coffee Demo Dataset Tests/src/TestImplementations"
     },
     {
-      "path": "./Business Foundation Tests/DisabledTests"
-    },
-    {
-      "path": "./Subscription Billing Tests/DisabledTests"
-    },
-    {
-      "path": "./Base Application/System/DevTools/CALTest"
-    },
-    {
-      "path": "./Bank Account Reconciliation With AI Tests/src/PromptTests"
-    },
-    {
-      "path": "./Bank Account Reconciliation With AI Tests/src/UnitTests"
-    },
-    {
-      "path": "./Test Runner/src/DataDrivenTest"
-    },
-    {
-      "path": "./AI Test Toolkit/src/TestSuite"
+      "path": "./Shopify Connector Test/DisabledTests"
     },
     {
       "path": "./System Application Test/DisabledTests"
@@ -319,21 +318,22 @@
       "path": "./System Application Test/Extension Management/testArtifacts"
     },
     {
-      "path": "./Performance Toolkit Tests/src/Mock Tests"
+      "path": "./AI Test Toolkit/src/TestSuite"
     },
     {
-      "path": "./Sales Lines Suggestions Tests/AI Tests"
+      "path": "./Subscription Billing Tests/DisabledTests"
     },
     {
-      "path": "./Sales Lines Suggestions Tests/AttachmentHandlerPromptTests"
+      "path": "./Business Foundation Tests/DisabledTests"
+    },
+    {
+      "path": "./Bank Account Reconciliation With AI Tests/src/PromptTests"
+    },
+    {
+      "path": "./Bank Account Reconciliation With AI Tests/src/UnitTests"
+    },
+    {
+      "path": "./Base Application/System/DevTools/CALTest"
     }
-  ],
-  "settings": {
-    "allint.enabled": false,
-    "al.enableCodeAnalysis": false,
-    "search.exclude": {
-      "**.xlf": true
-    },
-    "al.enableCodeActions": false
-  }
+  ]
 }
