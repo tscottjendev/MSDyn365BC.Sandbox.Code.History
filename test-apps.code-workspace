@@ -1,4 +1,12 @@
 {
+  "settings": {
+    "al.enableCodeActions": false,
+    "al.enableCodeAnalysis": false,
+    "search.exclude": {
+      "**.xlf": true
+    },
+    "allint.enabled": false
+  },
   "folders": [
     {
       "path": "./_Exclude_APIV1_ Tests"
@@ -361,31 +369,16 @@
       "path": "./Withholding Tax Tests"
     },
     {
-      "path": "./Quality Management/src/Configuration/Template/Test"
+      "path": "./System Application/Email/src/Test Email"
     },
     {
-      "path": "./Sales Lines Suggestions Tests/AI Tests"
+      "path": "./Contoso Coffee Demo Dataset Tests/src/TestImplementations"
     },
     {
-      "path": "./Sales Lines Suggestions Tests/AttachmentHandlerPromptTests"
+      "path": "./System Application Test Library/Extension Management/testArtifacts"
     },
     {
       "path": "./Base Application/System/DevTools/CALTest"
-    },
-    {
-      "path": "./Performance Toolkit Tests/src/Mock Tests"
-    },
-    {
-      "path": "./AI Test Toolkit/src/TestSuite"
-    },
-    {
-      "path": "./Test Runner/src/DataDrivenTest"
-    },
-    {
-      "path": "./Subcontracting-Tests/Tests"
-    },
-    {
-      "path": "./Subcontracting-Tests/src/Codeunits/Tests"
     },
     {
       "path": "./Bank Account Reconciliation With AI Tests/src/PromptTests"
@@ -394,21 +387,28 @@
       "path": "./Bank Account Reconciliation With AI Tests/src/UnitTests"
     },
     {
-      "path": "./System Application/Email/src/Test Email"
+      "path": "./Test Runner/src/DataDrivenTest"
     },
     {
-      "path": "./System Application Test Library/Extension Management/testArtifacts"
+      "path": "./AI Test Toolkit/src/TestSuite"
     },
     {
-      "path": "./Contoso Coffee Demo Dataset Tests/src/TestImplementations"
+      "path": "./Quality Management/src/Configuration/Template/Test"
+    },
+    {
+      "path": "./Performance Toolkit Tests/src/Mock Tests"
+    },
+    {
+      "path": "./Subcontracting-Tests/Tests"
+    },
+    {
+      "path": "./Subcontracting-Tests/src/Codeunits/Tests"
+    },
+    {
+      "path": "./Sales Lines Suggestions Tests/AI Tests"
+    },
+    {
+      "path": "./Sales Lines Suggestions Tests/AttachmentHandlerPromptTests"
     }
-  ],
-  "settings": {
-    "search.exclude": {
-      "**.xlf": true
-    },
-    "allint.enabled": false,
-    "al.enableCodeActions": false,
-    "al.enableCodeAnalysis": false
-  }
+  ]
 }
