@@ -61,8 +61,9 @@ codeunit 30153 "Shpfy GraphQL Rate Limit"
         if LastRequestedOn = 0DT then
             LastRequestedOn := CurrentDateTime - 1000;
         if (ExpectedCost = 0) or (ExpectedCost > LastAvailable) then begin
+            NextRequestAfter := CurrentDateTime;
             WaitTime := CalcWaitTime(ExpectedCost);
-            NextRequestAfter := CurrentDateTime + WaitTime;
+            NextRequestAfter := LastRequestedOn + WaitTime;
             WaitForRequestAvailable();
         end;
     end;
