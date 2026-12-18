@@ -304,10 +304,10 @@
       "path": "./Quality Management-Tests/DisabledTests"
     },
     {
-      "path": "./Subcontracting-Tests/Tests"
+      "path": "./PowerBI Reports Tests/DisabledTests"
     },
     {
-      "path": "./PowerBI Reports Tests/DisabledTests"
+      "path": "./Subcontracting-Tests/Tests"
     },
     {
       "path": "./Sales Lines Suggestions Tests/AI Tests"
