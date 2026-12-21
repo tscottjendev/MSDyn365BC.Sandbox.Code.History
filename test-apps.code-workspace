@@ -283,18 +283,6 @@
       "path": "./VAT Group Management Tests"
     },
     {
-      "path": "./Bank Account Reconciliation With AI Tests/src/PromptTests"
-    },
-    {
-      "path": "./Bank Account Reconciliation With AI Tests/src/UnitTests"
-    },
-    {
-      "path": "./Base Application/System/DevTools/CALTest"
-    },
-    {
-      "path": "./Subscription Billing Tests/DisabledTests"
-    },
-    {
       "path": "./Shopify Connector Test/DisabledTests"
     },
     {
