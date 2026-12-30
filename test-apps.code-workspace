@@ -1,12 +1,4 @@
 {
-  "settings": {
-    "search.exclude": {
-      "**.xlf": true
-    },
-    "al.enableCodeAnalysis": false,
-    "al.enableCodeActions": false,
-    "allint.enabled": false
-  },
   "folders": [
     {
       "path": "./AI Test Toolkit"
@@ -174,7 +166,7 @@
       "path": "./AI Test Toolkit/src/TestSuite"
     },
     {
-      "path": "./AI Test Toolkit/src/TestSuite"
+      "path": "./Test Runner/src/DataDrivenTest"
     },
     {
       "path": "./System Application/Email/src/Test Email"
