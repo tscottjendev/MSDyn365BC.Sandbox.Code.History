@@ -306,6 +306,9 @@
       "path": "./Quality Management/src/Configuration/Template/Test"
     },
     {
+      "path": "./Subcontracting-Tests/Tests"
+    },
+    {
       "path": "./Bank Account Reconciliation With AI Tests/src/PromptTests"
     },
     {
